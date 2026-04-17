@@ -1,0 +1,104 @@
+﻿Patient ID,Full Name,DOB,Height (cm),Weight (kg),Blood Pressure,Cholesterol (mg/dL),Diagnosis
+1001,ALLISON HILL,5/8/1976,,,128/61 ,211,
+1002, noah rhodes,9/4/1941,160,59,134/81,,Diabetes
+1003,Angie Henderson,7-Jan-96,166,55,122/85,214,Hypertension
+1004,  DANIEL WAGNER,5/7/1964,179,92,101/76,207,Heart Disease
+1005,cristian santos,12-Nov-78,182,57kg,126/70,183,Hypertension
+1006, CONNIE Lawrence,10/28/1976,182cm,80,106/88,,NA
+1007,ABIGAIL SHAFFER,20-Apr-49,155,,148/60,248mg/dL,
+1008,gina moore,21/06/1968,,84,105/91 ,180,Diabetes
+1009,Gabrielle Davis,11/24/1947,150,68kg,139/86,217mg/dL,Asthma
+1010,RYAN MUNOZ,1/26/1942,151,86,155/98,,Asthma
+1011,monica herrera,3/14/1960,156cm,89,126/96,,Heart Disease
+1012,Jamie Arnold,1/15/1964,183,54,117/66,,
+1013,LISA HENSLEY,5/26/1993,164,,123/95,,NA
+1014,michele williams,17-Oct-97,157,55,108/95,179mg/dL,Diabetes
+1015,Dylan Miller,12/9/1941,,75,121/73 ,169,Asthma
+1016,BRIAN RAMIREZ,7/29/1963,168cm,80,155/89,,Diabetes
+1017,holly wood,7/9/1953,164,54kg,126/60,232,Asthma
+1018,Derek Zuniga,8/21/1985,169,61,118/88,197,Diabetes
+1019,LISA JACKSON,16-Mar-56,163,,113/89,,NA
+1020,carla gray,8/10/1984,163,82,121/67,,NA
+1021,Margaret Hawkins Dds,21-Mar-46,173cm,69kg,138/76,205mg/dL,
+1022,PATTY PEREZ,17-Apr-63,,57,137/75 ,220,
+1023,ethan adams,4/23/1992,174,57,102/86,210,Asthma
+1024,Tommy Walter,4/28/1977,162,89,141/60,233,
+1025,MATTHEW FOSTER,23-May-99,164,,124/86,183mg/dL,NA
+1026,judy baker,10/1/1998,163cm,85,141/66,217mg/dL,Hypertension
+1027,Justin Baker,17/11/1966,156,59,129/67,201mg/dL,Hypertension
+1028,STEPHANIE ROSS,17/06/1981,187,71,104/71,,Heart Disease
+1029,zachary hicks,24-Mar-90,,97kg,145/70 ,,
+1030,Anthony Rodriguez,9/28/1949,177,76,105/97,179,Heart Disease
+1031,REBECCA HENDERSON,3-May-55,179cm,,150/72,162,Heart Disease
+1032,james ferrell,22-Jan-98,176,87,139/61,186mg/dL,Heart Disease
+1033,Tricia Valencia,4/14/1950,167,79kg,157/96,213mg/dL,Heart Disease
+1034,NATHAN MALDONADO,28/08/1993,152,97,133/100,,Heart Disease
+1035,debra davidson,25/05/1994,154,78,106/61,214mg/dL,Hypertension
+1036,Jeffrey Chavez,10/4/1951,,81,136/86 ,250mg/dL,Heart Disease
+1037,SHERRI BAKER,3/16/1999,185,,104/61,173mg/dL,
+1038,cassandra gaines,4/13/1967,164,81,143/79,223mg/dL,Hypertension
+1039,Elizabeth Fowler,29/11/1940,184,64,122/84,243mg/dL,Hypertension
+1040,BRITTANY FARMER,7-Jun-51,152,75,130/61,171mg/dL,Heart Disease
+1041,paula moreno,5/7/1989,186cm,85kg,110/81,236mg/dL,Heart Disease
+1042,Fred Smith,30/10/1961,184,57,111/100,,Diabetes
+1043,SHERRY DECKER,19/06/1992,,,150/81 ,,Hypertension
+1044,anthony humphrey,3/30/1967,178,56,144/98,,
+1045,Angelica Tucker,25-Oct-93,179,58kg,115/60,162mg/dL,
+1046,PHILIP CANNON,23/10/1984,183cm,59,144/95,,NA
+1047,john pierce,1/9/1998,181,89,135/96,151mg/dL,Hypertension
+1048,Shane Henderson,30-Mar-89,151,62,113/90,,Heart Disease
+1049,JOSHUA BLAIR,25-May-94,184,,123/100,162,
+1050,eric carney,11-Feb-56,,94,131/83 ,152mg/dL,Asthma
+1051,Jessica Holmes,5/19/1957,170cm,56,140/93,,Heart Disease
+1052,DANNY MORGAN,1/21/1950,168,67,160/98,,NA
+1053,crystal robinson,10/21/1992,182,68kg,102/90,174,Hypertension
+1054,Mark Perez,12/12/1986,157,90,112/99,198,
+1055,SHANNON JONES,7/31/1946,186,,102/99,,Heart Disease
+1056,michael lewis,4/4/1965,161cm,60,108/89,,Diabetes
+1057,Timothy Duncan,29/07/1998,,81kg,132/95 ,,
+1058,RICHARD AGUIRRE,11/10/1941,166,94,153/70,162mg/dL,Hypertension
+1059,brent jordan,8/26/1997,166,100,138/82,246,
+1060,John Daniel,4/4/1971,187,57,102/99,174,NA
+1061,VICTORIA GARCIA,12/5/1954,188cm,,126/76,,NA
+1062,gerald hensley,21-Oct-52,188,76,133/70,203mg/dL,Diabetes
+1063,Connor West,17-Oct-94,164,100,101/72,223,Asthma
+1064,DONALD WRIGHT,7/19/1970,,77,100/87 ,242mg/dL,NA
+1065,jessica callahan,1/7/1963,187,95kg,113/82,177,Heart Disease
+1066,Amber Kidd,12/29/1959,184cm,91,101/88,154,NA
+1067,TRACY HOUSE,23-Jan-95,171,,147/97,,
+1068,carol tucker,5/7/1993,173,86,158/88,207,Heart Disease
+1069,James Brown,8/7/1998,174,98kg,149/79,226,Asthma
+1070,WILLIAM BAKER,9/17/1954,180,63,102/80,157mg/dL,Asthma
+1071,jordan henderson,5/24/1954,,94,155/99 ,,Diabetes
+1072,Whitney Peters,11/1/1940,168,76,141/83,,
+1073,BRITTNEY PHILLIPS,21-Feb-84,183,,111/91,185,
+1074,lauren daniels,5/14/1952,155,55,151/93,176mg/dL,Hypertension
+1075,Amy Silva,4-May-66,172,73,134/94,154mg/dL,Diabetes
+1076,SARAH MOORE,24-Jul-61,166cm,98,153/94,,Hypertension
+1077,angela lopez,8-Mar-58,187,79kg,129/98,,Heart Disease
+1078,Megan Young,16-Jan-98,,60,113/63 ,200mg/dL,Hypertension
+1079,STEVE SANCHEZ,13-Dec-43,190,,151/94,,Heart Disease
+1080,lisa barnes,7/11/1991,168,84,140/62,160,Hypertension
+1081,Kelly Donovan,21/03/1958,164cm,70kg,112/68,198,Heart Disease
+1082,MIKE ALLEN,13-Feb-63,153,90,129/60,,Heart Disease
+1083,michael evans,17/11/1982,178,76,115/60,247,NA
+1084,Paul Jones,11/21/1973,158,89,105/74,,Heart Disease
+1085,ZACHARY FERRELL,4-Jun-66,,,154/90 ,170,NA
+1086,daniel baker,6/19/1985,185cm,52,148/65,169,Asthma
+1087,Shirley Suarez,20/08/1996,169,59,131/90,201,Diabetes
+1088,CHRISTOPHER BASS,9/18/1975,155,82,158/62,166,NA
+1089,lisa archer,10/4/1961,184,87kg,121/95,,
+1090,Aimee Montoya,7-Feb-41,184,82,125/64,194mg/dL,Diabetes
+1091,MATTHEW MCMILLAN,1/27/1947,181cm,,118/74,236,
+1092,brian rodriguez,11/27/1998,,90,156/95 ,165,Hypertension
+1093,Denise Jacobs,12/31/1956,151,52kg,111/89,,Hypertension
+1094,CHRISTINA WALTERS,5/18/1951,174,80,113/67,175mg/dL,Diabetes
+1095,john whitehead,9/25/1978,178,75,153/84,165mg/dL,Diabetes
+1096,Anna Henderson,4/16/1957,177cm,88,149/88,,Heart Disease
+1097,AARON WISE,10/29/1941,178,,151/71,,
+1098,deborah figueroa,8/8/1946,159,79,157/92,151,
+1099,Jessica Smith,10/27/1979,,93,110/98 ,,Diabetes
+1100,STEPHEN MCKEE,10/18/1968,179,78,160/95,,Diabetes
+1022,PATTY PEREZ,17-Apr-63,,57,137/75 ,220,
+1070,WILLIAM BAKER,9/17/1954,180,63,102/80,157mg/dL,Asthma
+1049,JOSHUA BLAIR,25-May-94,184,,123/100,162,
